@@ -1,0 +1,12 @@
+2026/12/19 05:49:57 main.go:45: 1 50387943343 404 {
+  "message": "Not Found",
+  "documentation_url": "https://docs.github.com/rest/actions/workflow-runs#delete-workflow-run-logs",
+  "status": "404"
+}
+
+2026/12/19 05:49:57 main.go:45: 1 50387943343 404 {
+  "message": "Not Found",
+  "documentation_url": "https://docs.github.com/rest/actions/workflow-runs#delete-a-workflow-run",
+  "status": "404"
+}
+
